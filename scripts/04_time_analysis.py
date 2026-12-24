@@ -1,61 +1,52 @@
-import pandas as pd
 
-sales_df = pd.read_excel("../output/cleaned_data.xlsx")
+import pandas as pd
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_FILE = BASE_DIR / "output" / "cleaned_data.xlsx"
 
 reporting_year = 2018
+
+sales_df = pd.read_excel(DATA_FILE)
 
 filtered_df = sales_df[sales_df["Year"] == reporting_year]
 
 monthly_sales = (
-    filtered_df
-    .groupby("Month")["Sales"]
+    filtered_df.groupby("Month")["Sales"]
     .sum()
     .reset_index()
 )
-
+print("Monthly Sales:")
 print(monthly_sales)
 
 quarterly_sales = (
-    filtered_df
-    .groupby("Quarter")["Sales"]
+    filtered_df.groupby("Quarter")["Sales"]
     .sum()
     .reset_index()
 )
-
+print("Quarterly Sales:")
 print(quarterly_sales)
 
-Yearly_sales = (
-    filtered_df
-    .groupby("Year")["Sales"]
+yearly_sales = (
+    filtered_df.groupby("Year")["Sales"]
     .sum()
     .reset_index()
 )
+print("Yearly Sales:")
+print(yearly_sales)
 
-print(Yearly_sales)
-
-Regional_sales = (
-    filtered_df
-    .groupby("Region")["Sales"]
+regional_sales = (
+    filtered_df.groupby("Region")["Sales"]
     .sum()
     .reset_index()
 )
+print("Regional Sales:")
+print(regional_sales)
 
-print(Regional_sales)
-
-Regional_sales = (
-    filtered_df
-    .groupby("Region")["Sales"]
+customerwise_sales = (
+    filtered_df.groupby("Customer Name")["Sales"]
     .sum()
     .reset_index()
 )
-
-print(Regional_sales)
-
-Customerwise_sales = (
-    filtered_df
-    .groupby("Customer Name")["Sales"]
-    .sum()
-    .reset_index()
-)
-
-print(Customerwise_sales)
+print("Customer-wise Sales:")
+print(customerwise_sales)
