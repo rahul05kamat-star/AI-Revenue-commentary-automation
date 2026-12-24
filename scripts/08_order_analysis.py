@@ -1,13 +1,15 @@
+
 import pandas as pd
+from pathlib import Path
 
-sales_df = pd.read_excel("../output/cleaned_data.xlsx")
+BASE_DIR = Path(__file__).resolve().parent.parent
+DATA_FILE = BASE_DIR / "output" / "cleaned_data.xlsx"
 
-# Recreate time columns if needed
-sales_df["month"] = sales_df["Order Date"].dt.month
-sales_df["quarter"] = sales_df["Order Date"].dt.quarter
-
-# Reporting year
 reporting_year = 2018
+
+sales_df = pd.read_excel(DATA_FILE)
+
+sales_df["Order Date"] = pd.to_datetime(sales_df["Order Date"])
 
 filtered_df = sales_df[sales_df["Year"] == reporting_year]
 
@@ -20,16 +22,15 @@ order_level = (
         Region=("Region", "first"),
         City=("City", "first"),
         Year=("Year", "first"),
-        Quarter=("quarter", "first"),
-        Month=("month", "first")
+        Quarter=("Quarter", "first"),
+        Month=("Month", "first")
     )
     .reset_index()
 )
 
 # Average Order Value by Region
 aov_region = (
-    order_level
-    .groupby("Region")["Sales"]
+    order_level.groupby("Region")["Sales"]
     .mean()
     .reset_index(name="Average Order Value")
     .sort_values(by="Average Order Value", ascending=False)
@@ -40,8 +41,7 @@ print(aov_region)
 
 # Average Order Value by City
 aov_city = (
-    order_level
-    .groupby("City")["Sales"]
+    order_level.groupby("City")["Sales"]
     .mean()
     .reset_index(name="Average Order Value")
     .sort_values(by="Average Order Value", ascending=False)
@@ -52,8 +52,7 @@ print(aov_city.head(20))
 
 # Average Order Value by Month
 aov_month = (
-    order_level
-    .groupby("Month")["Sales"]
+    order_level.groupby("Month")["Sales"]
     .mean()
     .reset_index(name="Average Order Value")
     .sort_values(by="Month")
@@ -64,8 +63,7 @@ print(aov_month)
 
 # Average Order Value by Quarter
 aov_quarter = (
-    order_level
-    .groupby("Quarter")["Sales"]
+    order_level.groupby("Quarter")["Sales"]
     .mean()
     .reset_index(name="Average Order Value")
     .sort_values(by="Quarter")
@@ -76,8 +74,7 @@ print(aov_quarter)
 
 # Orders per Customer by Region
 orders_customer_region = (
-    filtered_df
-    .groupby("Region")
+    filtered_df.groupby("Region")
     .agg(
         Orders=("Order ID", "nunique"),
         Customers=("Customer ID", "nunique")
@@ -87,7 +84,7 @@ orders_customer_region = (
 
 orders_customer_region["Orders per Customer"] = (
     orders_customer_region["Orders"] /
-    orders_customer_region["Customers"]
+    orders_customer_region["Customers"].replace(0, pd.NA)
 )
 
 print("Orders per Customer by Region")
@@ -95,8 +92,7 @@ print(orders_customer_region)
 
 # Orders per Customer by Month
 orders_customer_month = (
-    filtered_df
-    .groupby("month")
+    filtered_df.groupby("Month")
     .agg(
         Orders=("Order ID", "nunique"),
         Customers=("Customer ID", "nunique")
@@ -106,7 +102,7 @@ orders_customer_month = (
 
 orders_customer_month["Orders per Customer"] = (
     orders_customer_month["Orders"] /
-    orders_customer_month["Customers"]
+    orders_customer_month["Customers"].replace(0, pd.NA)
 )
 
 print("Orders per Customer by Month")
