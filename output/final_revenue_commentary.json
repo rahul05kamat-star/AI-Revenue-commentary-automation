@@ -1,0 +1,62 @@
+{
+    "metadata": {
+        "reporting_period": "2017-11-01",
+        "purpose": "AI Revenue Commentary"
+    },
+    "sections": {
+        "Total_Regions": {
+            "section_type": "total_regions",
+            "display_cell": "F11",
+            "decompose_by": "State",
+            "commentary": "Total Regions revenue increased by $113,091, or 36.2%, to $425,840 YTD versus $312,749 prior YTD. The most material positive drivers were California ($25,291), Indiana ($15,603), Virginia ($13,541), New Jersey ($13,213), and Pennsylvania ($11,845); there were no negative revenue drivers."
+        },
+        "Central": {
+            "section_type": "region",
+            "display_cell": "F7",
+            "decompose_by": "State",
+            "commentary": "Revenue increased by $36,824, or 55.1%, to $103,608 YTD from $66,784 in the prior year. The most material positive driver was Indiana at $15,603, with Other contributing $21,220; there were no negative revenue drivers."
+        },
+        "East": {
+            "section_type": "region",
+            "display_cell": "F8",
+            "decompose_by": "State",
+            "commentary": "Revenue increased by $31,847, or 33.0%, to $128,471 YTD versus $96,624 in the prior period. The most material positive drivers were New Jersey at $13,213, Pennsylvania at $11,845, and Rhode Island at $7,204; there were no negative revenue drivers, while Other was unfavorable by $415."
+        },
+        "West": {
+            "section_type": "region",
+            "display_cell": "F9",
+            "decompose_by": "State",
+            "commentary": "Revenue increased by $34,367, or 37.3%, to $126,445 YTD from $92,078. The most material positive drivers were California at $25,291, Nevada at $8,793, and Colorado at $7,124; Other decreased by $6,841."
+        },
+        "South": {
+            "section_type": "region",
+            "display_cell": "F10",
+            "decompose_by": "State",
+            "commentary": "South revenue increased by $10,054, or 17.6%, to $67,316 YTD versus $57,262 previously, driven primarily by Virginia at $13,541; Other was unfavorable by $3,487, with no negative state drivers reported."
+        },
+        "Total_Products": {
+            "section_type": "total_products",
+            "display_cell": "F19",
+            "decompose_by": "Product",
+            "commentary": "Revenue increased by $113,091, or 36.2%, to $425,840 YTD from $312,749, driven primarily by Canon imageCLASS 2200 Advanced Copier ($25,900), partially offset by Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind (-$14,489)."
+        },
+        "Furniture": {
+            "section_type": "product",
+            "display_cell": "F16",
+            "decompose_by": "Product",
+            "commentary": "Furniture revenue increased by $15,286, or 13.6%, to $127,424 YTD versus $112,138 prior YTD. No specific positive or negative revenue drivers were identified; the full variance is recorded as Other."
+        },
+        "Office Supplies": {
+            "section_type": "product",
+            "display_cell": "F17",
+            "decompose_by": "Product",
+            "commentary": "Office Supplies revenue increased by $29,435, or 30.7%, to $125,306 YTD versus $95,871 prior YTD. The most material positive driver was High Speed Automatic Electric Letter Opener at $8,843, partially offset by Fellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind at -$14,489; Other contributed $35,082."
+        },
+        "Technology": {
+            "section_type": "product",
+            "display_cell": "F18",
+            "decompose_by": "Product",
+            "commentary": "Technology Product revenue increased by $68,370, or 65.3%, to $173,110 YTD versus $104,739 prior YTD. The most material positive drivers were Canon imageCLASS 2200 Advanced Copier ($25,900), 3D Systems Cube Printer, 2nd Generation, Magenta ($9,100), HP Designjet T520 Inkjet Large Format Printer - 24\" Color ($8,750), and Okidata MB760 Printer ($7,834), with Other contributing $16,786; there were no negative revenue drivers."
+        }
+    }
+}

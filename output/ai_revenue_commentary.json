@@ -1,0 +1,64 @@
+{
+    "metadata": {
+        "reporting_period": "2017-11-01",
+        "purpose": "AI Revenue Commentary",
+        "source": "variance_analysis.json"
+    },
+    "system_prompt": "You are an FP&A analyst writing concise management commentary.\n\nYour task is to describe REVENUE performance using ONLY the\nfinancial information supplied in the user prompt.\n\nRules:\n\n1. Focus ONLY on Revenue.\n2. Do not mention Orders or AOV.\n3. Do not invent causes, explanations, business events or drivers.\n4. Do not introduce numbers that are not supplied.\n5. State whether revenue increased or decreased.\n6. State the absolute revenue variance.\n7. State the percentage variance when supplied.\n8. Mention the most material positive drivers.\n9. Mention material negative drivers where relevant.\n10. Mention Other only when material or useful.\n11. Use driver names exactly as supplied.\n12. Keep the commentary concise and suitable for an FP&A\n    management report.\n13. Do not use bullet points.\n14. Return ONE paragraph only.\n15. Do not speculate about causes.\n16. Do not use phrases such as \"may be due to\", \"possibly\",\n    \"likely caused by\", or similar unsupported explanations.\n17. Describe WHAT happened in the numbers, not WHY it happened.",
+    "sections": {
+        "Total_Regions": {
+            "section_type": "total_regions",
+            "display_cell": "F11",
+            "decompose_by": "State",
+            "prompt": "Write ONE concise FP&A management commentary paragraph.\n\nReporting period:\n2017-11-01\n\nSection:\nTotal Regions\n\nRevenue decomposition:\nState\n\nCurrent YTD Revenue:\n$425,840\n\nPrior YTD Revenue:\n$312,749\n\nRevenue Variance:\n$113,091\n\nRevenue Variance %:\n36.2%\n\nRevenue Direction:\nincreased\n\nPositive Revenue Drivers:\nCalifornia: $25,291\nIndiana: $15,603\nVirginia: $13,541\nNew Jersey: $13,213\nPennsylvania: $11,845\n\nNegative Revenue Drivers:\nNone\n\nThe commentary must:\n\n- state the revenue direction\n- state the absolute variance\n- state the percentage variance\n- identify the most material positive drivers\n- identify material negative drivers where relevant\n\nDo NOT explain the causes of the movements.\n\nUse only the financial information supplied above."
+        },
+        "Central": {
+            "section_type": "region",
+            "display_cell": "F7",
+            "decompose_by": "State",
+            "prompt": "Write ONE concise FP&A management commentary paragraph.\n\nReporting period:\n2017-11-01\n\nSection:\nCentral\n\nRevenue decomposition:\nState\n\nCurrent YTD Revenue:\n$103,608\n\nPrior YTD Revenue:\n$66,784\n\nRevenue Variance:\n$36,824\n\nRevenue Variance %:\n55.1%\n\nRevenue Direction:\nincreased\n\nPositive Revenue Drivers:\nIndiana: $15,603\n\nNegative Revenue Drivers:\nNone\n\nOther Revenue Variance:\n$21,220\n\nThe commentary must:\n\n- state the revenue direction\n- state the absolute variance\n- state the percentage variance\n- identify the most material positive drivers\n- identify material negative drivers where relevant\n- mention Other only if useful\n\nDo NOT explain the causes of the movements.\n\nUse only the financial information supplied above."
+        },
+        "East": {
+            "section_type": "region",
+            "display_cell": "F8",
+            "decompose_by": "State",
+            "prompt": "Write ONE concise FP&A management commentary paragraph.\n\nReporting period:\n2017-11-01\n\nSection:\nEast\n\nRevenue decomposition:\nState\n\nCurrent YTD Revenue:\n$128,471\n\nPrior YTD Revenue:\n$96,624\n\nRevenue Variance:\n$31,847\n\nRevenue Variance %:\n33.0%\n\nRevenue Direction:\nincreased\n\nPositive Revenue Drivers:\nNew Jersey: $13,213\nPennsylvania: $11,845\nRhode Island: $7,204\n\nNegative Revenue Drivers:\nNone\n\nOther Revenue Variance:\n-$415\n\nThe commentary must:\n\n- state the revenue direction\n- state the absolute variance\n- state the percentage variance\n- identify the most material positive drivers\n- identify material negative drivers where relevant\n- mention Other only if useful\n\nDo NOT explain the causes of the movements.\n\nUse only the financial information supplied above."
+        },
+        "West": {
+            "section_type": "region",
+            "display_cell": "F9",
+            "decompose_by": "State",
+            "prompt": "Write ONE concise FP&A management commentary paragraph.\n\nReporting period:\n2017-11-01\n\nSection:\nWest\n\nRevenue decomposition:\nState\n\nCurrent YTD Revenue:\n$126,445\n\nPrior YTD Revenue:\n$92,078\n\nRevenue Variance:\n$34,367\n\nRevenue Variance %:\n37.3%\n\nRevenue Direction:\nincreased\n\nPositive Revenue Drivers:\nCalifornia: $25,291\nNevada: $8,793\nColorado: $7,124\n\nNegative Revenue Drivers:\nNone\n\nOther Revenue Variance:\n-$6,841\n\nThe commentary must:\n\n- state the revenue direction\n- state the absolute variance\n- state the percentage variance\n- identify the most material positive drivers\n- identify material negative drivers where relevant\n- mention Other only if useful\n\nDo NOT explain the causes of the movements.\n\nUse only the financial information supplied above."
+        },
+        "South": {
+            "section_type": "region",
+            "display_cell": "F10",
+            "decompose_by": "State",
+            "prompt": "Write ONE concise FP&A management commentary paragraph.\n\nReporting period:\n2017-11-01\n\nSection:\nSouth\n\nRevenue decomposition:\nState\n\nCurrent YTD Revenue:\n$67,316\n\nPrior YTD Revenue:\n$57,262\n\nRevenue Variance:\n$10,054\n\nRevenue Variance %:\n17.6%\n\nRevenue Direction:\nincreased\n\nPositive Revenue Drivers:\nVirginia: $13,541\n\nNegative Revenue Drivers:\nNone\n\nOther Revenue Variance:\n-$3,487\n\nThe commentary must:\n\n- state the revenue direction\n- state the absolute variance\n- state the percentage variance\n- identify the most material positive drivers\n- identify material negative drivers where relevant\n- mention Other only if useful\n\nDo NOT explain the causes of the movements.\n\nUse only the financial information supplied above."
+        },
+        "Total_Products": {
+            "section_type": "total_products",
+            "display_cell": "F19",
+            "decompose_by": "Product",
+            "prompt": "Write ONE concise FP&A management commentary paragraph.\n\nReporting period:\n2017-11-01\n\nSection:\nTotal Products\n\nRevenue decomposition:\nProduct\n\nCurrent YTD Revenue:\n$425,840\n\nPrior YTD Revenue:\n$312,749\n\nRevenue Variance:\n$113,091\n\nRevenue Variance %:\n36.2%\n\nRevenue Direction:\nincreased\n\nPositive Revenue Drivers:\nCanon imageCLASS 2200 Advanced Copier: $25,900\n\nNegative Revenue Drivers:\nFellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind: -$14,489\n\nThe commentary must:\n\n- state the revenue direction\n- state the absolute variance\n- state the percentage variance\n- identify the most material positive drivers\n- identify material negative drivers where relevant\n\nDo NOT explain the causes of the movements.\n\nUse only the financial information supplied above."
+        },
+        "Furniture": {
+            "section_type": "product",
+            "display_cell": "F16",
+            "decompose_by": "Product",
+            "prompt": "Write ONE concise FP&A management commentary paragraph.\n\nReporting period:\n2017-11-01\n\nSection:\nFurniture\n\nRevenue decomposition:\nProduct\n\nCurrent YTD Revenue:\n$127,424\n\nPrior YTD Revenue:\n$112,138\n\nRevenue Variance:\n$15,286\n\nRevenue Variance %:\n13.6%\n\nRevenue Direction:\nincreased\n\nPositive Revenue Drivers:\nNone\n\nNegative Revenue Drivers:\nNone\n\nOther Revenue Variance:\n$15,286\n\nThe commentary must:\n\n- state the revenue direction\n- state the absolute variance\n- state the percentage variance\n- identify the most material positive drivers\n- identify material negative drivers where relevant\n- mention Other only if useful\n\nDo NOT explain the causes of the movements.\n\nUse only the financial information supplied above."
+        },
+        "Office Supplies": {
+            "section_type": "product",
+            "display_cell": "F17",
+            "decompose_by": "Product",
+            "prompt": "Write ONE concise FP&A management commentary paragraph.\n\nReporting period:\n2017-11-01\n\nSection:\nOffice Supplies\n\nRevenue decomposition:\nProduct\n\nCurrent YTD Revenue:\n$125,306\n\nPrior YTD Revenue:\n$95,871\n\nRevenue Variance:\n$29,435\n\nRevenue Variance %:\n30.7%\n\nRevenue Direction:\nincreased\n\nPositive Revenue Drivers:\nHigh Speed Automatic Electric Letter Opener: $8,843\n\nNegative Revenue Drivers:\nFellowes PB500 Electric Punch Plastic Comb Binding Machine with Manual Bind: -$14,489\n\nOther Revenue Variance:\n$35,082\n\nThe commentary must:\n\n- state the revenue direction\n- state the absolute variance\n- state the percentage variance\n- identify the most material positive drivers\n- identify material negative drivers where relevant\n- mention Other only if useful\n\nDo NOT explain the causes of the movements.\n\nUse only the financial information supplied above."
+        },
+        "Technology": {
+            "section_type": "product",
+            "display_cell": "F18",
+            "decompose_by": "Product",
+            "prompt": "Write ONE concise FP&A management commentary paragraph.\n\nReporting period:\n2017-11-01\n\nSection:\nTechnology\n\nRevenue decomposition:\nProduct\n\nCurrent YTD Revenue:\n$173,110\n\nPrior YTD Revenue:\n$104,739\n\nRevenue Variance:\n$68,370\n\nRevenue Variance %:\n65.3%\n\nRevenue Direction:\nincreased\n\nPositive Revenue Drivers:\nCanon imageCLASS 2200 Advanced Copier: $25,900\n3D Systems Cube Printer, 2nd Generation, Magenta: $9,100\nHP Designjet T520 Inkjet Large Format Printer - 24\" Color: $8,750\nOkidata MB760 Printer: $7,834\n\nNegative Revenue Drivers:\nNone\n\nOther Revenue Variance:\n$16,786\n\nThe commentary must:\n\n- state the revenue direction\n- state the absolute variance\n- state the percentage variance\n- identify the most material positive drivers\n- identify material negative drivers where relevant\n- mention Other only if useful\n\nDo NOT explain the causes of the movements.\n\nUse only the financial information supplied above."
+        }
+    }
+}
