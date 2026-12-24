@@ -1,0 +1,194 @@
+[
+    {
+        "section": "Total",
+        "kpi": "Revenue",
+        "parameter": "City",
+        "commentary_cell": "F7",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: City\nKPI: Revenue\n\nCurrent YTD: $504,453.43\nPrevious YTD: $384,892.40\nVariance: $+119,561.02\n\nTop positive Revenue drivers:\nLafayette: +17,913.84\nLos Angeles: +13,098.24\nPhiladelphia: +11,597.13\nLakewood: +9,793.32\nSan Francisco: +9,229.49\n\nTop negative Revenue drivers:\nNew York City: -14,428.99\nAtlanta: -4,311.37\nMidland: -3,999.70\nFlorence: -3,663.83\nKenosha: -3,506.78\n\nWrite the management commentary."
+    },
+    {
+        "section": "Total",
+        "kpi": "Orders",
+        "parameter": "City",
+        "commentary_cell": "F8",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: City\nKPI: Orders\n\nCurrent YTD: 2,196\nPrevious YTD: 1,744\nVariance: +452\n\nTop positive Orders drivers:\nLos Angeles: +65 orders\nNew York City: +39 orders\nChicago: +33 orders\nSan Francisco: +30 orders\nSeattle: +22 orders\n\nTop negative Orders drivers:\nSan Diego: -17 orders\nLawrence: -11 orders\nPlantation: -11 orders\nMesa: -11 orders\nClinton: -11 orders\n\nWrite the management commentary."
+    },
+    {
+        "section": "Total",
+        "kpi": "AOV",
+        "parameter": "City",
+        "commentary_cell": "F9",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: City\nKPI: AOV\n\nCurrent YTD: $229.71\nPrevious YTD: $220.70\nVariance: $+9.02\n\nTop positive AOV drivers:\nNoblesville: AOV changed by $+2,541.53\nLafayette: AOV changed by $+2,115.55\nLehi: AOV changed by $+1,483.17\nLakewood: AOV changed by $+1,391.58\nSparks: AOV changed by $+1,161.94\n\nTop negative AOV drivers:\nBurlington: AOV changed by $-1,840.63\nMorristown: AOV changed by $-1,313.97\nConcord: AOV changed by $-1,290.33\nAmarillo: AOV changed by $-917.62\nWashington: AOV changed by $-869.28\n\nWrite the management commentary."
+    },
+    {
+        "section": "Central",
+        "kpi": "Revenue",
+        "parameter": "State",
+        "commentary_cell": "F14",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: State\nKPI: Revenue\n\nCurrent YTD: $120,338.56\nPrevious YTD: $85,687.57\nVariance: $+34,650.99\n\nTop positive Revenue drivers:\nIndiana: +17,801.31\nTexas: +7,711.20\nOklahoma: +5,137.57\nIllinois: +3,862.70\nMissouri: +2,231.47\n\nTop negative Revenue drivers:\nMinnesota: -4,354.52\nIowa: -869.73\nWisconsin: -10.84\n\nWrite the management commentary."
+    },
+    {
+        "section": "Central",
+        "kpi": "Orders",
+        "parameter": "State",
+        "commentary_cell": "F15",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: State\nKPI: Orders\n\nCurrent YTD: 529\nPrevious YTD: 405\nVariance: +124\n\nTop positive Orders drivers:\nTexas: +44 orders\nIllinois: +33 orders\nOklahoma: +26 orders\nWisconsin: +14 orders\nMichigan: +10 orders\n\nTop negative Orders drivers:\nMinnesota: -15 orders\nIndiana: -3 orders\n\nWrite the management commentary."
+    },
+    {
+        "section": "Central",
+        "kpi": "AOV",
+        "parameter": "State",
+        "commentary_cell": "F16",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: State\nKPI: AOV\n\nCurrent YTD: $227.48\nPrevious YTD: $211.57\nVariance: $+15.91\n\nTop positive AOV drivers:\nIndiana: AOV changed by $+590.19\nNebraska: AOV changed by $+102.08\nMissouri: AOV changed by $+80.44\nKansas: AOV changed by $+73.65\nTexas: AOV changed by $+2.07\n\nTop negative AOV drivers:\nIowa: AOV changed by $-307.80\nOklahoma: AOV changed by $-305.35\nWisconsin: AOV changed by $-192.58\nMichigan: AOV changed by $-34.87\nIllinois: AOV changed by $-25.93\n\nWrite the management commentary."
+    },
+    {
+        "section": "East",
+        "kpi": "Revenue",
+        "parameter": "Customer",
+        "commentary_cell": "F21",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Revenue\n\nCurrent YTD: $151,107.96\nPrevious YTD: $128,552.78\nVariance: $+22,555.18\n\nTop positive Revenue drivers:\nBill Shonely: +9,135.19\nChristopher Conant: +8,539.02\nKaren Daniels: +6,241.28\nCaroline Jumper: +5,028.57\nCindy Stewart: +5,016.55\n\nTop negative Revenue drivers:\nPeter Fuller: -7,678.23\nKeith Dawkins: -5,850.51\nQuincy Jones: -4,409.85\nRick Hansen: -3,419.87\nNaresj Patel: -3,385.61\n\nWrite the management commentary."
+    },
+    {
+        "section": "East",
+        "kpi": "Orders",
+        "parameter": "Customer",
+        "commentary_cell": "F22",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Orders\n\nCurrent YTD: 655\nPrevious YTD: 542\nVariance: +113\n\nTop positive Orders drivers:\nTed Butterfield: +13 orders\nJonathan Doherty: +12 orders\nStewart Carmichael: +12 orders\nCaroline Jumper: +9 orders\nClay Ludtke: +7 orders\n\nTop negative Orders drivers:\nNaresj Patel: -10 orders\nPeter Fuller: -10 orders\nValerie Takahito: -8 orders\nStewart Visinsky: -8 orders\nSung Pak: -8 orders\n\nWrite the management commentary."
+    },
+    {
+        "section": "East",
+        "kpi": "AOV",
+        "parameter": "Customer",
+        "commentary_cell": "F23",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: AOV\n\nCurrent YTD: $230.70\nPrevious YTD: $237.18\nVariance: $-6.48\n\nTop positive AOV drivers:\nDaniel Raglin: AOV changed by $+1,502.69\nValerie Mitchum: AOV changed by $+1,275.49\nBrooke Gillingham: AOV changed by $+809.93\nClaudia Bergmann: AOV changed by $+515.22\nEugene Barchas: AOV changed by $+512.97\n\nTop negative AOV drivers:\nEdward Becker: AOV changed by $-1,449.58\nAnnie Thurman: AOV changed by $-1,275.57\nDean percer: AOV changed by $-1,065.93\nMichael Moore: AOV changed by $-1,000.60\nDan Reichenbach: AOV changed by $-800.87\n\nWrite the management commentary."
+    },
+    {
+        "section": "West",
+        "kpi": "Revenue",
+        "parameter": "Customer",
+        "commentary_cell": "F28",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Revenue\n\nCurrent YTD: $150,368.03\nPrevious YTD: $105,896.25\nVariance: $+44,471.78\n\nTop positive Revenue drivers:\nEdward Hooks: +5,902.07\nMax Jones: +4,909.71\nDennis Pardue: +4,685.08\nKaren Ferguson: +4,173.81\nMaribeth Schnelling: +4,114.95\n\nTop negative Revenue drivers:\nFred Hopkins: -4,607.27\nSarah Brown: -3,862.10\nSean Christensen: -2,803.92\nGeorge Ashbrook: -2,572.50\nSandra Glassco: -2,562.17\n\nWrite the management commentary."
+    },
+    {
+        "section": "West",
+        "kpi": "Orders",
+        "parameter": "Customer",
+        "commentary_cell": "F29",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Orders\n\nCurrent YTD: 645\nPrevious YTD: 512\nVariance: +133\n\nTop positive Orders drivers:\nBill Donatelli: +8 orders\nXylona Preis: +7 orders\nLinda Cazamias: +7 orders\nLena Radford: +7 orders\nLena Creighton: +7 orders\n\nTop negative Orders drivers:\nRick Wilson: -9 orders\nSandra Glassco: -9 orders\nKunst Miller: -7 orders\nLena Cacioppo: -7 orders\nJustin MacKendrick: -7 orders\n\nWrite the management commentary."
+    },
+    {
+        "section": "West",
+        "kpi": "AOV",
+        "parameter": "Customer",
+        "commentary_cell": "F30",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: AOV\n\nCurrent YTD: $233.13\nPrevious YTD: $206.83\nVariance: $+26.30\n\nTop positive AOV drivers:\nMichelle Arnett: AOV changed by $+1,594.86\nEd Braxton: AOV changed by $+1,235.98\nKelly Collister: AOV changed by $+1,229.56\nYoseph Carroll: AOV changed by $+1,184.28\nRick Huthwaite: AOV changed by $+960.14\n\nTop negative AOV drivers:\nJas O'Carroll: AOV changed by $-1,012.75\nCharles Crestani: AOV changed by $-726.47\nJustin Hirsh: AOV changed by $-650.59\nDeirdre Greer: AOV changed by $-562.90\nNora Paige: AOV changed by $-482.93\n\nWrite the management commentary."
+    },
+    {
+        "section": "South",
+        "kpi": "Revenue",
+        "parameter": "Customer",
+        "commentary_cell": "F35",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Revenue\n\nCurrent YTD: $82,638.88\nPrevious YTD: $64,755.80\nVariance: $+17,883.08\n\nTop positive Revenue drivers:\nSanjit Engle: +8,805.04\nAnna Häberlin: +3,571.10\nMark Cousins: +3,236.41\nMeg Tillman: +2,503.47\nRandy Ferguson: +2,415.37\n\nTop negative Revenue drivers:\nChristopher Martinez: -6,682.26\nJoseph Holt: -4,297.64\nKatrina Willman: -3,747.93\nGiulietta Baptist: -3,631.96\nJim Epp: -3,165.74\n\nWrite the management commentary."
+    },
+    {
+        "section": "South",
+        "kpi": "Orders",
+        "parameter": "Customer",
+        "commentary_cell": "F36",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Orders\n\nCurrent YTD: 367\nPrevious YTD: 285\nVariance: +82\n\nTop positive Orders drivers:\nPaul Prost: +11 orders\nMichael Kennedy: +7 orders\nAnthony Johnson: +7 orders\nJoy Smith: +6 orders\nClytie Kelty: +6 orders\n\nTop negative Orders drivers:\nGiulietta Baptist: -9 orders\nJim Epp: -8 orders\nFred Harton: -7 orders\nSue Ann Reed: -6 orders\nChristopher Martinez: -5 orders\n\nWrite the management commentary."
+    },
+    {
+        "section": "South",
+        "kpi": "AOV",
+        "parameter": "Customer",
+        "commentary_cell": "F37",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: AOV\n\nCurrent YTD: $225.17\nPrevious YTD: $227.21\nVariance: $-2.04\n\nTop positive AOV drivers:\nAnna Häberlin: AOV changed by $+760.53\nRandy Ferguson: AOV changed by $+447.29\nAnne McFarland: AOV changed by $+408.29\nJoe Kamberova: AOV changed by $+300.40\nBen Ferrer: AOV changed by $+274.90\n\nTop negative AOV drivers:\nJamie Kunitz: AOV changed by $-995.21\nPatrick Jones: AOV changed by $-415.68\nCraig Yedwab: AOV changed by $-379.76\nDebra Catini: AOV changed by $-257.32\nValerie Dominguez: AOV changed by $-126.92\n\nWrite the management commentary."
+    },
+    {
+        "section": "Furniture",
+        "kpi": "Revenue",
+        "parameter": "Customer",
+        "commentary_cell": "F42",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Revenue\n\nCurrent YTD: $159,208.08\nPrevious YTD: $141,241.62\nVariance: $+17,966.46\n\nTop positive Revenue drivers:\nMaribeth Schnelling: +3,997.33\nLaura Armstrong: +3,799.85\nSusan Pistek: +3,461.25\nAlejandro Savely: +2,888.82\nScot Coram: +2,887.06\n\nTop negative Revenue drivers:\nPeter Fuller: -6,837.35\nQuincy Jones: -4,404.90\nJoseph Holt: -4,297.64\nJoel Eaton: -3,779.21\nTracy Blumstein: -3,193.26\n\nWrite the management commentary."
+    },
+    {
+        "section": "Furniture",
+        "kpi": "Orders",
+        "parameter": "Customer",
+        "commentary_cell": "F43",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Orders\n\nCurrent YTD: 465\nPrevious YTD: 377\nVariance: +88\n\nTop positive Orders drivers:\nJonathan Doherty: +6 orders\nHerbert Flentye: +5 orders\nBeth Paige: +4 orders\nPatrick Gardner: +4 orders\nKen Lonsdale: +4 orders\n\nTop negative Orders drivers:\nPeter Fuller: -5 orders\nNatalie Webber: -5 orders\nClaudia Bergmann: -4 orders\nJoel Eaton: -4 orders\nEleni McCrary: -3 orders\n\nWrite the management commentary."
+    },
+    {
+        "section": "Furniture",
+        "kpi": "AOV",
+        "parameter": "Customer",
+        "commentary_cell": "F44",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: AOV\n\nCurrent YTD: $342.38\nPrevious YTD: $374.65\nVariance: $-32.26\n\nTop positive AOV drivers:\nMaribeth Schnelling: AOV changed by $+1,996.31\nSung Pak: AOV changed by $+1,554.50\nEd Braxton: AOV changed by $+1,271.11\nLaura Armstrong: AOV changed by $+1,251.76\nSylvia Foulston: AOV changed by $+1,241.97\n\nTop negative AOV drivers:\nBill Donatelli: AOV changed by $-1,925.70\nTracy Blumstein: AOV changed by $-1,589.45\nAmy Hunt: AOV changed by $-1,281.31\nGreg Tran: AOV changed by $-1,223.07\nAnna Andreadi: AOV changed by $-874.85\n\nWrite the management commentary."
+    },
+    {
+        "section": "Office Supplies",
+        "kpi": "Revenue",
+        "parameter": "Customer",
+        "commentary_cell": "F49",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Revenue\n\nCurrent YTD: $145,084.63\nPrevious YTD: $117,025.08\nVariance: $+28,059.54\n\nTop positive Revenue drivers:\nEdward Hooks: +5,168.37\nAdam Bellavance: +4,647.61\nDennis Pardue: +4,593.98\nAlex Avila: +3,905.42\nJonathan Doherty: +2,866.49\n\nTop negative Revenue drivers:\nChristopher Martinez: -6,682.26\nShirley Daniels: -3,967.29\nCassandra Brandow: -3,388.77\nLena Creighton: -2,837.30\nPierre Wener: -2,644.55\n\nWrite the management commentary."
+    },
+    {
+        "section": "Office Supplies",
+        "kpi": "Orders",
+        "parameter": "Customer",
+        "commentary_cell": "F50",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Orders\n\nCurrent YTD: 1,340\nPrevious YTD: 1,029\nVariance: +311\n\nTop positive Orders drivers:\nJonathan Doherty: +12 orders\nPaul Prost: +12 orders\nClay Ludtke: +10 orders\nStewart Carmichael: +10 orders\nMichael Kennedy: +9 orders\n\nTop negative Orders drivers:\nJesus Ocampo: -8 orders\nKarl Braun: -8 orders\nTracy Blumstein: -8 orders\nCraig Carroll: -8 orders\nTamara Manning: -8 orders\n\nWrite the management commentary."
+    },
+    {
+        "section": "Office Supplies",
+        "kpi": "AOV",
+        "parameter": "Customer",
+        "commentary_cell": "F51",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: AOV\n\nCurrent YTD: $108.27\nPrevious YTD: $113.73\nVariance: $-5.45\n\nTop positive AOV drivers:\nAlex Avila: AOV changed by $+1,939.23\nFrank Carlisle: AOV changed by $+1,924.17\nDennis Pardue: AOV changed by $+1,121.56\nBrian Stugart: AOV changed by $+925.86\nClaudia Bergmann: AOV changed by $+737.18\n\nTop negative AOV drivers:\nLena Creighton: AOV changed by $-3,014.86\nShirley Daniels: AOV changed by $-1,313.54\nAnnie Thurman: AOV changed by $-1,270.87\nHunter Glantz: AOV changed by $-1,095.07\nBarry Gonzalez: AOV changed by $-816.83\n\nWrite the management commentary."
+    },
+    {
+        "section": "Technology",
+        "kpi": "Revenue",
+        "parameter": "Customer",
+        "commentary_cell": "F56",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Revenue\n\nCurrent YTD: $200,160.73\nPrevious YTD: $126,625.70\nVariance: $+73,535.02\n\nTop positive Revenue drivers:\nTamara Chand: +17,499.95\nChristopher Conant: +11,322.32\nBill Shonely: +9,106.83\nSanjit Engle: +9,032.79\nDaniel Raglin: +5,399.91\n\nTop negative Revenue drivers:\nSarah Brown: -5,232.58\nKeith Dawkins: -5,193.78\nKatrina Willman: -3,747.93\nTodd Sumrall: -3,515.96\nFred Hopkins: -3,149.93\n\nWrite the management commentary."
+    },
+    {
+        "section": "Technology",
+        "kpi": "Orders",
+        "parameter": "Customer",
+        "commentary_cell": "F57",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: Orders\n\nCurrent YTD: 391\nPrevious YTD: 338\nVariance: +53\n\nTop positive Orders drivers:\nRick Bensley: +5 orders\nMaria Etezadi: +5 orders\nScot Coram: +4 orders\nPaul Prost: +4 orders\nClay Ludtke: +4 orders\n\nTop negative Orders drivers:\nValerie Dominguez: -4 orders\nPeter Fuller: -4 orders\nRoy Phan: -4 orders\nSarah Brown: -4 orders\nWilliam Brown: -3 orders\n\nWrite the management commentary."
+    },
+    {
+        "section": "Technology",
+        "kpi": "AOV",
+        "parameter": "Customer",
+        "commentary_cell": "F58",
+        "system_instruction": "You are an FP&A analyst writing concise management commentary.\n\nUse ONLY the financial data provided.\n\nWrite commentary for the specified KPI.\n\nRules:\n- Write 1 concise sentence, or 2 sentences where necessary.\n- State the direction and magnitude of the KPI movement.\n- Identify the most important positive drivers.\n- Mention important negative or offsetting drivers where relevant.\n- Use the selected decomposition parameter exactly as provided.\n- Do not invent business reasons or causes.\n- Do not infer information that is not provided.\n- Do not discuss another KPI.\n- Do not repeat the section name.\n- Do not use the KPI name as a heading.\n- Do not use bullet points.\n- Return commentary text only.",
+        "prompt": "Parameter: Customer\nKPI: AOV\n\nCurrent YTD: $511.92\nPrevious YTD: $374.63\nVariance: $+137.29\n\nTop positive AOV drivers:\nSanjit Engle: AOV changed by $+4,516.40\nMax Jones: AOV changed by $+4,404.20\nKelly Collister: AOV changed by $+2,899.44\nCorinna Mitchell: AOV changed by $+1,628.55\nValerie Mitchum: AOV changed by $+1,259.39\n\nTop negative AOV drivers:\nDean percer: AOV changed by $-2,066.93\nNatalie Webber: AOV changed by $-1,249.97\nBarry Französisch: AOV changed by $-702.22\nJustin Ritter: AOV changed by $-656.21\nDan Reichenbach: AOV changed by $-545.20\n\nWrite the management commentary."
+    }
+]
